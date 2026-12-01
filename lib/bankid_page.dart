@@ -1,6 +1,6 @@
 import 'package:bankid_demo/bankid_models.dart';
 import 'package:bankid_demo/bankid_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_state_notifier/flutter_state_notifier.dart';
 import 'package:provider/provider.dart';
 
