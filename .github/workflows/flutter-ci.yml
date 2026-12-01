@@ -22,3 +22,16 @@ jobs:
     - run: flutter test
     
 #    - run: flutter build web --no-pub --no-tree-shake-icons
+
+  # Fast Android smoke build: debug APK, one ABI, in parallel with the checks above.
+  android-build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v7
+    - uses: actions/setup-java@v6
+      with:
+        distribution: temurin
+        java-version: 21
+        cache: gradle
+    - uses: kuhnroyal/flutter-fvm-config-action/setup@v3.3
+    - run: flutter build apk --debug --target-platform android-arm64
