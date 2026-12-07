@@ -181,10 +181,10 @@ packages:
     dependency: "direct dev"
     description:
       name: dependency_validator
-      sha256: "8f8590242efd1688747dfda5c3bb87b53b3b0c7c176cdd1f4ffbcd1c9b814c09"
+      sha256: "1e430de3592ae27ea5470f7e497f6030e7b7af5be4c0090fad26335594280748"
       url: "https://pub.dev"
     source: hosted
-    version: "5.1.0"
+    version: "5.1.1"
   dio:
     dependency: "direct main"
     description:
